@@ -14,7 +14,7 @@ const SITE = {
     description: "Armeet Narang is a psychologist and psychotherapist in Pune working with anxiety, depression, OCD, trauma, relationships, and queer-affirmative care. Book via WhatsApp.",
     keywords:    "therapist in Pune, psychologist Pune, psychotherapy Pune, anxiety therapy Pune, depression counselling Pune, queer affirmative therapy Pune, CBT Pune, online therapy India, Armeet Narang",
     author:      "Armeet Narang",
-    ogImage:     "images/og-image.png",
+    ogImage:     "images/og-image-v2.png",
     twitterCard: "summary_large_image",
   },
 
@@ -187,15 +187,15 @@ const SITE = {
         whatsappText: "Hi. I want to book an appointment for Viman Nagar",
       },
       {
-        type: "In-Person", name: "Salunkhe Vihar",
-        address: "Girme Towers, 101/102, Salunke Vihar Rd, Oxford Village, Pune 411004",
-        whatsappText: "Hi. I want to book an appointment for Salunkhe Vihar",
+        type: "In-Person", name: "NIBM",
+        address: "Raheja Vista Center Point, Autadwadi Handewadi, Engracia, Mohammed Wadi, Pune 411060",
+        whatsappText: "Hi. I want to book an appointment for NIBM",
       },
       {
-        type: "In-Person", name: "Law College Road",
-        address: "Flat No 4, Sunlit Apartment, Prabhat Film Rd, Erandwane, Pune 411004",
-        mapsUrl: "https://maps.app.goo.gl/UZN3J1hjnh2tcHQW7",   // optional; if omitted, links.html builds a Google Maps search from the address
-        whatsappText: "Hi. I want to book an appointment for Law College Road",
+        type: "In-Person", name: "Prabhat Road",
+        address: "Flat No 103 & 104, Sanskruti Prabhat Apartments, Prabhat Rd, Opp. Symbiosis School, Deccan Gymkhana, Pune 411004",
+        // mapsUrl: "https://maps.app.goo.gl/...",   // optional: paste a short Google Maps link here. If omitted, the /links page builds directions from the address.
+        whatsappText: "Hi. I want to book an appointment for Prabhat Road",
       },
       {
         type: "In-Person", name: "Camp",
